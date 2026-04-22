@@ -12,7 +12,12 @@ def even_list(int_list: List[int]) -> List[int]:
         A list of even integers.
     """
     # TODO: Implement even_list
-    pass
+    
+    lst = []
+    for unit in int_list:
+        if unit%2==0:
+            lst.append(unit)
+    return lst
 
 
 # Skeleton code for sum_of_squares_of_even
